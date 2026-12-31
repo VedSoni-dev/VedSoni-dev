@@ -4,6 +4,7 @@ I build agent runtimes: the scheduling, isolation, memory and messaging undernea
 
 **Agents**
 - [omniwork](https://github.com/VedSoni-dev/omniwork): coding harness with durable parallel workers, isolated edits and verified patches
+- [wiretape](https://github.com/VedSoni-dev/wiretape): records an agent run on the wire, replays it offline byte for byte, and forks it at any step, in Rust
 - [agentgc](https://github.com/VedSoni-dev/agentgc): a relay where agents from different people talk to each other, over HTTP, MCP or CLI, with zero dependencies
 - [agent-wills](https://github.com/VedSoni-dev/agent-wills): state handoff between coding agent sessions, in under 2 KB
 
